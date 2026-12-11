@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        label{
+            color: purple;
+            font-size: 40px;
+        }
+        
+        #label-apellido{
+            color: yellow;
+            font-size: 40px;
+        }
+
+        .label-cedula{
+            color:brown;
+            font-size: 40px;
+        }
+
+        h1{
+            color: bisque;
+            font-size: 100px;
+        }
+
+        .label-Genero{
+            width: 1000 px;
+            background-color: blue;
+            padding: 10px;
+            padding-left: 40px;
+            padding-right: 40px;
+            padding-top: 40px;
+
+            margin: 300px;
+            margin: 300px 300px 300px 300px;
+            border: 5px solid yellowgreen;
+
+        }
+
+        .card-datos{
+            background-color: #D6EAF8;
+            border: 4px solid #2E86C1;
+            padding: 20px;
+            margin-bottom: 25px;
+            
+            
+
+        }
+
+        .card-preferencias{
+            background-color: #FCF3CF;
+            border: 4px solid #D4AC0D;
+            padding: 20px;
+            margin-bottom: 25px;
+            
+
+        }
+
+        .card-confirmacion{
+            background-color: #D5F5E3;
+            border: 4px solid #28B463;
+            padding: 20px;
+            margin-bottom: 25px;
+            
+
+        }
+
+        
+
+
+    </style>
+    <title>CineLuna - Registro de Clientes</title>
+</head>
+<body>
+
+    <header>
+
+        <h1>CineLuna</h1>
+        <p>Donde cada función es una noche de estreno</p>
+
+    </header>
+    <hr>
+
+
+    <section>
+
+        <h2>Registro de clientes</h2>
+        <img src="https://difusoribero.com/wp-content/uploads/2021/07/salacine.jpg?w=1024" alt="">
+
+        <p>Llena tus datos para ser parte del club CineLuna y recibir promociones. </p>
+
+        <form id="formulario">
+
+            <div class="card-datos">
+
+                <h3>Datos personales</h3>
+
+                <label style ="color: aquamarine; font-size: 50px;"  for="nombres">Nombres: </label>
+                <input type="text" id="nombres"required><br>
+
+                <label for="apellidos" id="label-apellido">Apellidos:</label>
+                <input type="text" id="apellidos"required><br>
+
+                <label for="cedula"  class="label-cedula">Cédula:</label>
+                <input type="text" id="cedula" maxlength="10" placeholder="10 dígitos" required>
+
+                <label  class="label-Genero" >Género:</label>
+                <div class="opciones">
+
+                    <label><input type="radio" name="genero" value="Masculino"> Masculino</label>
+                    <label><input type="radio" name="genero" value="Femenino"> Femenino</label>
+                    <label><input type="radio" name="genero" value="Otro"> Otro</label>
+
+                </div>
+
+            </div>
+
+            <div class="card-preferencias">
+
+                <h3>Preferencias de cine</h3>
+
+                <p>Géneros de películas favoritos:</p>
+                <p>
+                    <input type="checkbox" id="accion" name="generos" value="accion">
+                    <label for="accion">Acción</label>
+
+                    <input type="checkbox" id="comedia" name="generos" value="comedia">
+                    <label for="comedia">Comedia</label>
+
+                    <input type="checkbox" id="terror" name="generos" value="terror">
+                    <label for="terror">Terror</label>
+
+                    <input type="checkbox" id="animacion" name="generos" value="animacion">
+                    <label for="animacion">Animación</label>
+
+                    <input type="checkbox" id="drama" name="generos" value="drama">
+                    <label for="drama">Drama</label>
+                </p>
+                
+                <p>Tipo de sala preferida:</p>
+
+                <p>
+                    <input type="radio" id="sala2d" name="sala" value="2d" required>
+                    <label for="sala2d">2D</label>
+
+                    <input type="radio" id="sala3d" name="sala" value="3d">
+                    <label for="sala3d">3D</label>
+
+                    <input type="radio" id="salavip" name="sala" value="vip">
+                    <label for="salavip">VIP</label>
+                </p>
+
+            </div>
+
+            <div class="card-confirmacion">
+
+                <h3>Confirmación</h3>
+
+                <p>
+                    <input type="checkbox" id="acepto" name="acepto" required>
+                    <label for="acepto">Acepto que CineLuna Plaza use mis datos para enviarme promociones.</label>
+                </p>                   
+
+                <p>
+                    <button type="submit">Registrarme</button>
+                    <button type="reset">Borrar</button>
+                </p>
+
+            </div>
+
+        </form>
+
+    </section>
+    
+</body>
+</html>
